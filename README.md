@@ -1,10 +1,27 @@
 # Kāhu
 
-A map of New Zealand. The map and its places work with no signal; the live layers use the internet. No ads, no accounts, no tracking.
+Kāhu is a map of Aotearoa New Zealand that knows what is going on. The whole country comes with it, so it works where there is no signal. When there is some, it shows what is flying, sailing, shaking and blowing about right now.
+
+Free, with no ads, no accounts and no tracking.
 
 For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (421 MB).
 
 <p><img src="pictures/kahu-1.webp" width="31%" alt="Kāhu, screenshot 1"> <img src="pictures/kahu-2.webp" width="31%" alt="Kāhu, screenshot 2"> <img src="pictures/kahu-3.webp" width="31%" alt="Kāhu, screenshot 3"> <img src="pictures/kahu-4.webp" width="31%" alt="Kāhu, screenshot 4"> <img src="pictures/kahu-5.webp" width="31%" alt="Kāhu, screenshot 5"> <img src="pictures/kahu-6.webp" width="31%" alt="Kāhu, screenshot 6"></p>
+
+## What it does
+
+- **The whole country, offline.** Roads, tracks, peaks and bays are all on your phone. No signal needed.
+- **Mountains that stand up.** Tilt the map and see Aoraki, Milford Sound and the rest in 3D, by day, dusk or night.
+- **Planes and ships, live.** Tap one to see how fast it’s going and how high it is. The ships are mostly at sea level.
+- **Earthquakes, volcanoes and warnings.** Was that a truck? Now you can check.
+- **Weather, wind, waves and tides.** Five days ahead for the towns, and the wind drawn over the whole country.
+- **More than 58,000 places.** Huts, campsites, walks, waterfalls, marae, cafés, EV chargers. Also 4,774 toilets. You’ll thank us.
+- **A bit of space.** The aurora, the clouds from above, and yesterday’s picture from a satellite.
+- **English or te reo Māori.** Place names too, where the Māori name is known.
+
+## Good to know
+
+Needs Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
 
 ## How to install it
 
