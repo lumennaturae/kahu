@@ -4,6 +4,13 @@ A map of New Zealand. The map and its places work with no signal; the live layer
 
 For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (421 MB).
 
+<img src="pictures/kahu-1.webp" width="31%" alt="Kāhu, screenshot 1">
+<img src="pictures/kahu-2.webp" width="31%" alt="Kāhu, screenshot 2">
+<img src="pictures/kahu-3.webp" width="31%" alt="Kāhu, screenshot 3">
+<img src="pictures/kahu-4.webp" width="31%" alt="Kāhu, screenshot 4">
+<img src="pictures/kahu-5.webp" width="31%" alt="Kāhu, screenshot 5">
+<img src="pictures/kahu-6.webp" width="31%" alt="Kāhu, screenshot 6">
+
 ## How to install it
 
 1. **Samsung only:** turn off Auto Blocker first. Settings, Security and privacy, Auto Blocker.
@@ -21,5 +28,9 @@ Add `https://github.com/lumennaturae/kahu` to [Obtainium](https://github.com/Imr
 ## For the careful
 
 Every version is signed with the same key. SHA-256 of its certificate: `dd1ee21457d12417739c13f118bd6d223f8576e730c8ff0e6fade31df4a415aa`
+
+## Credits for the pictures
+
+The pictures of Kāhu show map data © OpenStreetMap contributors (ODbL), hills from Mapterhorn, LINZ (CC BY 4.0) and Copernicus GLO-30, huts from the Department of Conservation (CC BY 4.0), volcano levels from GeoNet (CC BY 3.0 NZ), weather from Open-Meteo (CC BY 4.0) and planes from adsb.lol (ODbL). Everything else in the app is credited in the app.
 
 Made in Aotearoa by Lumen Naturae. hello@lumennaturae.org
