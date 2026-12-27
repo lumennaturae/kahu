@@ -4,12 +4,7 @@ A map of New Zealand. The map and its places work with no signal; the live layer
 
 For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (421 MB).
 
-<img src="pictures/kahu-1.webp" width="31%" alt="Kāhu, screenshot 1">
-<img src="pictures/kahu-2.webp" width="31%" alt="Kāhu, screenshot 2">
-<img src="pictures/kahu-3.webp" width="31%" alt="Kāhu, screenshot 3">
-<img src="pictures/kahu-4.webp" width="31%" alt="Kāhu, screenshot 4">
-<img src="pictures/kahu-5.webp" width="31%" alt="Kāhu, screenshot 5">
-<img src="pictures/kahu-6.webp" width="31%" alt="Kāhu, screenshot 6">
+<p><img src="pictures/kahu-1.webp" width="31%" alt="Kāhu, screenshot 1"> <img src="pictures/kahu-2.webp" width="31%" alt="Kāhu, screenshot 2"> <img src="pictures/kahu-3.webp" width="31%" alt="Kāhu, screenshot 3"> <img src="pictures/kahu-4.webp" width="31%" alt="Kāhu, screenshot 4"> <img src="pictures/kahu-5.webp" width="31%" alt="Kāhu, screenshot 5"> <img src="pictures/kahu-6.webp" width="31%" alt="Kāhu, screenshot 6"></p>
 
 ## How to install it
 
