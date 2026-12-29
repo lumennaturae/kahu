@@ -1,17 +1,18 @@
 # Kāhu
 
-Kāhu is a map of Aotearoa New Zealand that knows what is going on. The whole country comes with it, so it works where there is no signal. When there is some, it shows what is flying, sailing, shaking and blowing about right now.
+Kāhu is a map of Aotearoa New Zealand that knows what is going on. It shows what is flying, sailing, shaking and blowing about right now. Save the whole country to your phone and the map works where there is no signal, too.
 
 Free, with no ads, no accounts and no tracking.
 
-For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (422 MB).
+For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (45 MB).
 
 <p><img src="pictures/kahu-1.webp" width="31%" alt="Kāhu, screenshot 1"> <img src="pictures/kahu-2.webp" width="31%" alt="Kāhu, screenshot 2"> <img src="pictures/kahu-3.webp" width="31%" alt="Kāhu, screenshot 3"> <img src="pictures/kahu-4.webp" width="31%" alt="Kāhu, screenshot 4"> <img src="pictures/kahu-5.webp" width="31%" alt="Kāhu, screenshot 5"> <img src="pictures/kahu-6.webp" width="31%" alt="Kāhu, screenshot 6"></p>
 
 ## What it does
 
-- **The whole country, offline.** Roads, tracks, peaks and bays are all on your phone. No signal needed.
+- **The whole country, saved if you like.** The close-up map loads as you look around. Or save all of it once, about 380 MB, and every road, track, peak and bay works with no signal.
 - **Mountains that stand up.** Tilt the map and see Aoraki, Milford Sound and the rest in 3D, by day, dusk or night.
+- **A look called Signal.** Glowing coasts, a grid over the sea, and brackets that lock on to whatever you tap. Completely unnecessary. We like it.
 - **Planes and ships, live.** Tap one to see how fast it’s going and how high it is. The ships are mostly at sea level.
 - **Earthquakes, volcanoes, fires and warnings.** Was that a truck? Now you can check. Fires go back a week.
 - **Rain radar, weather, wind, waves and tides.** The last two hours of rain, five days ahead for the towns, and the wind drawn over the whole country.
@@ -21,7 +22,7 @@ For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/l
 
 ## Good to know
 
-Needs Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, RainViewer, Environment Canterbury, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
+Needs Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. The close-up map comes from GitHub, which sees your internet address when you use it. Save the map and turn on Stay offline, and Kāhu uses no internet at all. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, RainViewer, Environment Canterbury, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
 
 ## How to install it
 
