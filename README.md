@@ -13,15 +13,15 @@ For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/l
 - **The whole country, offline.** Roads, tracks, peaks and bays are all on your phone. No signal needed.
 - **Mountains that stand up.** Tilt the map and see Aoraki, Milford Sound and the rest in 3D, by day, dusk or night.
 - **Planes and ships, live.** Tap one to see how fast it’s going and how high it is. The ships are mostly at sea level.
-- **Earthquakes, volcanoes and warnings.** Was that a truck? Now you can check.
-- **Weather, wind, waves and tides.** Five days ahead for the towns, and the wind drawn over the whole country.
+- **Earthquakes, volcanoes, fires and warnings.** Was that a truck? Now you can check. Fires go back a week.
+- **Rain radar, weather, wind, waves and tides.** The last two hours of rain, five days ahead for the towns, and the wind drawn over the whole country.
 - **More than 58,000 places.** Huts, campsites, walks, waterfalls, marae, cafés, EV chargers. Also 4,774 toilets. You’ll thank us.
 - **A bit of space.** The aurora, the clouds from above, and yesterday’s picture from a satellite.
 - **English or te reo Māori.** Place names too, where the Māori name is known.
 
 ## Good to know
 
-Needs Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
+Needs Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, RainViewer, Environment Canterbury, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
 
 ## How to install it
 
