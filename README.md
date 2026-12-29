@@ -43,6 +43,6 @@ Every version is signed with the same key. SHA-256 of its certificate: `dd1ee214
 
 ## Credits for the pictures
 
-The pictures of Kāhu show map data © OpenStreetMap contributors (ODbL), hills from Mapterhorn, LINZ (CC BY 4.0) and Copernicus GLO-30, huts from the Department of Conservation (CC BY 4.0), volcano levels from GeoNet (CC BY 3.0 NZ), weather from Open-Meteo (CC BY 4.0) and planes from adsb.lol (ODbL). Everything else in the app is credited in the app.
+The pictures of Kāhu show map data © OpenStreetMap contributors (ODbL), hills from Mapterhorn, LINZ (CC BY 4.0) and Copernicus GLO-30, huts from the Department of Conservation (CC BY 4.0), volcano levels from GeoNet (CC BY 3.0 NZ), weather from Open-Meteo (CC BY 4.0), weather data by RainViewer for the rain radar, city lights from NASA Black Marble and planes from adsb.lol (ODbL). Everything else in the app is credited in the app.
 
 Made in Aotearoa by Lumen Naturae. hello@lumennaturae.org
