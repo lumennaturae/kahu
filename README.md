@@ -4,7 +4,7 @@ Kāhu is a map of Aotearoa New Zealand that knows what is going on. The whole co
 
 Free, with no ads, no accounts and no tracking.
 
-For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (421 MB).
+For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (422 MB).
 
 <p><img src="pictures/kahu-1.webp" width="31%" alt="Kāhu, screenshot 1"> <img src="pictures/kahu-2.webp" width="31%" alt="Kāhu, screenshot 2"> <img src="pictures/kahu-3.webp" width="31%" alt="Kāhu, screenshot 3"> <img src="pictures/kahu-4.webp" width="31%" alt="Kāhu, screenshot 4"> <img src="pictures/kahu-5.webp" width="31%" alt="Kāhu, screenshot 5"> <img src="pictures/kahu-6.webp" width="31%" alt="Kāhu, screenshot 6"></p>
 
