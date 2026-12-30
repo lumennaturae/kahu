@@ -22,7 +22,7 @@ For Android phones and tablets. Download [kahu.apk](https://github.com/lumennatu
 
 ## Good to know
 
-For phones and tablets with Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. The close-up map comes from GitHub, which sees your internet address when you use it. Save the map and turn on Stay offline, and Kāhu uses no internet at all. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, RainViewer, Environment Canterbury, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
+For phones and tablets with Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. The close-up map comes from GitHub, which sees your internet address when you use it. If you switch on small updates, Kāhu asks GitHub for those once a day. Save the map and turn on Stay offline, and Kāhu uses no internet at all. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, RainViewer, Environment Canterbury, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
 
 ## How to install it
 
