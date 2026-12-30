@@ -4,7 +4,7 @@ Kāhu is a map of Aotearoa New Zealand that knows what is going on. It shows wha
 
 Free, with no ads, no accounts and no tracking.
 
-For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (45 MB).
+For Android phones and tablets. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/latest/download/kahu.apk) (45 MB).
 
 <p><img src="pictures/kahu-1.webp" width="31%" alt="Kāhu, screenshot 1"> <img src="pictures/kahu-2.webp" width="31%" alt="Kāhu, screenshot 2"> <img src="pictures/kahu-3.webp" width="31%" alt="Kāhu, screenshot 3"> <img src="pictures/kahu-4.webp" width="31%" alt="Kāhu, screenshot 4"> <img src="pictures/kahu-5.webp" width="31%" alt="Kāhu, screenshot 5"> <img src="pictures/kahu-6.webp" width="31%" alt="Kāhu, screenshot 6"></p>
 
@@ -22,7 +22,7 @@ For Android. Download [kahu.apk](https://github.com/lumennaturae/kahu/releases/l
 
 ## Good to know
 
-Needs Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. The close-up map comes from GitHub, which sees your internet address when you use it. Save the map and turn on Stay offline, and Kāhu uses no internet at all. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, RainViewer, Environment Canterbury, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
+For phones and tablets with Android 9 or newer. It asks for your location only when you tap the button for it, and never sends it to us. The close-up map comes from GitHub, which sees your internet address when you use it. Save the map and turn on Stay offline, and Kāhu uses no internet at all. Live layers come from GeoNet, MetService, Civil Defence, Open-Meteo, RainViewer, Environment Canterbury, adsb.lol, NASA and others, and each can be late or missing. Don’t use Kāhu to navigate a boat or a plane, and check with DOC before you head into the hills.
 
 ## How to install it
 
